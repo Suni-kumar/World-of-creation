@@ -1,0 +1,7 @@
+{
+  "name": "SepFol",
+  "description": "Study & Vault OS combining local document vault and spaced repetition flashcard engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
